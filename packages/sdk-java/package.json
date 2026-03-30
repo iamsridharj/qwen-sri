@@ -1,0 +1,6 @@
+{
+  "name": "@qwen-code-replica/sdk-java",
+  "version": "0.1.0",
+  "description": "Java SDK for Qwen Code replica",
+  "private": true
+}

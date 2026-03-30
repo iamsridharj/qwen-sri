@@ -1,0 +1,43 @@
+{
+  "name": "@qwen-code-replica/core",
+  "version": "0.1.0",
+  "description": "Core engine for Qwen Code replica - AI providers, tools, and agent logic",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.36.0",
+    "@google/genai": "^1.30.0",
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "openai": "^5.11.0",
+    "diff": "^7.0.0",
+    "glob": "^10.5.0",
+    "ws": "^8.18.0",
+    "uuid": "^9.0.1",
+    "marked": "^15.0.0",
+    "chokidar": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/diff": "^7.0.2",
+    "@types/node": "^20.11.24",
+    "@types/uuid": "^10.0.0",
+    "@types/ws": "^8.5.10",
+    "typescript": "^5.3.3",
+    "vitest": "^1.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

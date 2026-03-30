@@ -1,0 +1,17 @@
+{
+  "name": "@qwen-code-replica/webui",
+  "version": "0.1.0",
+  "description": "Shared web UI components",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "react": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "typescript": "^5.3.3"
+  }
+}

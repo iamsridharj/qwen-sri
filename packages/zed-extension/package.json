@@ -1,0 +1,12 @@
+{
+  "name": "@qwen-code-replica/zed-extension",
+  "version": "0.1.0",
+  "description": "Zed editor extension for Qwen Code replica",
+  "type": "module",
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

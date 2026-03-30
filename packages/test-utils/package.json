@@ -1,0 +1,17 @@
+{
+  "name": "@qwen-code-replica/test-utils",
+  "version": "0.1.0",
+  "description": "Shared testing utilities",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "@qwen-code-replica/core": "file:../core"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^1.3.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@qwen-code-replica/cli",
+  "version": "0.1.0",
+  "description": "Terminal UI for Qwen Code replica using Ink (React for CLI)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "qwen-replica": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@qwen-code-replica/core": "file:../core",
+    "ink": "^6.2.0",
+    "react": "^19.1.0",
+    "yargs": "^17.7.2",
+    "dotenv": "^17.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "@types/react": "^19.1.0",
+    "@types/yargs": "^17.0.32",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
